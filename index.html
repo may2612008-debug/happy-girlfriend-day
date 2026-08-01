@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Happy Girlfriend Day ❤️
+</title>
+
+<!-- Google Fonts -->
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+rel="stylesheet">
+
+<!-- Font Awesome -->
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- CSS -->
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+BACKGROUND LAYERS
+========================================== -->
+
+<div id="backgroundGradient"></div>
+
+<div id="starsContainer"></div>
+
+<div id="sparklesContainer"></div>
+
+<div id="petalsContainer"></div>
+
+<div id="floatingHeartsContainer"></div>
+
+<!-- ==========================================
+AUDIO
+========================================== -->
+
+<audio
+id="musicOne"
+preload="auto">
+
+<source
+src="assets/music/song1.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<audio
+id="musicTwo"
+preload="auto">
+
+<source
+src="assets/music/song2.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- ==========================================
+LOADING SCREEN
+========================================== -->
+
+<section
+id="loadingPage">
+
+<div class="loadingCard">
+
+<div id="loadingHeart">
+
+❤️
+
+</div>
+
+<h1>
+
+Happy Girlfriend Day
+
+</h1>
+
+<p>
+
+Every page in this little website
+was made with love,
+just for you.
+
+</p>
+
+<div class="loadingBar">
+
+<div id="loadingFill"></div>
+
+</div>
+
+<button
+id="startJourneyButton">
+
+Start Our Journey ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+MAIN WEBSITE
+========================================== -->
+
+<main
+id="website">
+
+<!-- ==========================================
+INTRO
+========================================== -->
+
+<section
+id="pageIntro"
+class="page active">
+
+<div class="glassCard">
+
+<h1>
+
+Hi Tanu ❤️
+
+</h1>
+
+<p
+id="introTyping">
+
+</p>
+
+<button
+id="introContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+MUSIC
+========================================== -->
+
+<section
+id="pageMusic"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+Choose A Song 🎵
+
+</h1>
+
+<p>
+
+Let's begin this journey with music.
+
+</p>
+
+<div class="musicButtons">
+
+<button
+id="playSongOne">
+
+🎵 Song One
+
+</button>
+
+<button
+id="playSongTwo">
+
+🎶 Song Two
+
+</button>
+
+</div>
+
+<button
+id="musicContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- ==========================================
+BOUQUET PAGE
+========================================== -->
+
+<section
+id="pageBouquet"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+Choose Your Bouquet 💐
+
+</h1>
+
+<p>
+
+Which bouquet would make you smile the most?
+
+</p>
+
+<div
+id="bouquetGallery"
+class="imageGrid">
+
+<div class="imageCard bouquetCard" data-bouquet="1">
+<img src="assets/bouquet/bouquet1.png" alt="Bouquet 1">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard bouquetCard" data-bouquet="2">
+<img src="assets/bouquet/bouquet2.png" alt="Bouquet 2">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard bouquetCard" data-bouquet="3">
+<img src="assets/bouquet/bouquet3.png" alt="Bouquet 3">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard bouquetCard" data-bouquet="4">
+<img src="assets/bouquet/bouquet4.png" alt="Bouquet 4">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard bouquetCard" data-bouquet="5">
+<img src="assets/bouquet/bouquet5.png" alt="Bouquet 5">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard bouquetCard" data-bouquet="6">
+<img src="assets/bouquet/bouquet6.png" alt="Bouquet 6">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+</div>
+
+<textarea
+id="bouquetMessage"
+placeholder="Write a sweet message..."></textarea>
+
+<button id="bouquetContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+JHUMKA PAGE
+========================================== -->
+
+<section
+id="pageJhumka"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+Choose Your Jhumka ✨
+
+</h1>
+
+<p>
+
+Pick the one you love the most.
+
+</p>
+
+<div
+id="jhumkaGallery"
+class="imageGrid">
+
+<div class="imageCard jhumkaCard" data-jhumka="1">
+<img src="assets/jhumka/jhumka1.png" alt="Jhumka 1">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard jhumkaCard" data-jhumka="2">
+<img src="assets/jhumka/jhumka2.png" alt="Jhumka 2">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard jhumkaCard" data-jhumka="3">
+<img src="assets/jhumka/jhumka3.png" alt="Jhumka 3">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard jhumkaCard" data-jhumka="4">
+<img src="assets/jhumka/jhumka4.png" alt="Jhumka 4">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard jhumkaCard" data-jhumka="5">
+<img src="assets/jhumka/jhumka5.png" alt="Jhumka 5">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+</div>
+
+<button id="jhumkaContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+CHOCOLATE PAGE
+========================================== -->
+
+<section
+id="pageChocolate"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+Choose Some Chocolates 🍫
+
+</h1>
+
+<p>
+
+Sweet memories deserve sweet chocolates.
+
+</p>
+
+<div
+id="chocolateGallery"
+class="imageGrid">
+
+<div class="imageCard chocolateCard" data-chocolate="1">
+<img src="assets/chocolate/chocolate1.png" alt="Chocolate 1">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard chocolateCard" data-chocolate="2">
+<img src="assets/chocolate/chocolate2.png" alt="Chocolate 2">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard chocolateCard" data-chocolate="3">
+<img src="assets/chocolate/chocolate3.png" alt="Chocolate 3">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard chocolateCard" data-chocolate="4">
+<img src="assets/chocolate/chocolate4.png" alt="Chocolate 4">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard chocolateCard" data-chocolate="5">
+<img src="assets/chocolate/chocolate5.png" alt="Chocolate 5">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+<div class="imageCard chocolateCard" data-chocolate="6">
+<img src="assets/chocolate/chocolate6.png" alt="Chocolate 6">
+<div class="selectedBadge">❤️ Selected</div>
+</div>
+
+</div>
+
+<button id="chocolateContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+FOOD DATE PAGE
+========================================== -->
+
+<section
+id="pageFood"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+Our Dream Food Date 🍜❤️
+
+</h1>
+
+<p>
+
+Every flavour is your favourite. ❤️
+
+</p>
+
+<div class="foodGrid">
+
+<div class="foodCard">
+<div class="foodEmoji">🥟</div>
+<h3>Momos</h3>
+<p>Let's go on a momo date together.</p>
+</div>
+
+<div class="foodCard">
+<div class="foodEmoji">🍦</div>
+<h3>Ice Cream</h3>
+<p>Every flavour is all flavour.</p>
+</div>
+
+<div class="foodCard">
+<div class="foodEmoji">🍫</div>
+<h3>Chocolate</h3>
+<p>We'll always save room for dessert.</p>
+</div>
+
+<div class="foodCard">
+<div class="foodEmoji">🍕</div>
+<h3>Pizza</h3>
+<p>One slice for you, one for me.</p>
+</div>
+
+<div class="foodCard">
+<div class="foodEmoji">☕</div>
+<h3>Coffee</h3>
+<p>Long conversations over coffee.</p>
+</div>
+
+<div class="foodCard">
+<div class="foodEmoji">🌮</div>
+<h3>Street Food</h3>
+<p>The best dates don't need fancy places.</p>
+</div>
+
+</div>
+
+<button id="foodContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- ==========================================
+PAGE 7 : LOVE LETTER
+========================================== -->
+
+<section
+id="pageLetter"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+A Letter For You ❤️
+
+</h1>
+
+<div id="letterPaper">
+
+<p id="letterTyping"></p>
+
+</div>
+
+<button
+id="letterContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+PAGE 8 : DREAM DATES
+========================================== -->
+
+<section
+id="pageDreams"
+class="page">
+
+<div class="glassCard">
+
+<h1>
+
+Our Dream Dates ❤️
+
+</h1>
+
+<p>
+
+One day...
+I want to complete every one of these with you.
+
+</p>
+
+<div id="dreamChecklist">
+
+<label><input type="checkbox" class="dreamCheck"> 🌅 Watch Sunset Together</label>
+
+<label><input type="checkbox" class="dreamCheck"> 🚗 Long Drive</label>
+
+<label><input type="checkbox" class="dreamCheck"> 🍜 Eat Momos</label>
+
+<label><input type="checkbox" class="dreamCheck"> 🍦 Ice Cream Date</label>
+
+<label><input type="checkbox" class="dreamCheck"> 🎬 Watch A Movie</label>
+
+<label><input type="checkbox" class="dreamCheck"> 📸 Take Lots Of Pictures</label>
+
+</div>
+
+<textarea
+
+id="dreamMessage"
+
+placeholder="Write your dream here... ❤️"></textarea>
+
+<button
+
+id="dreamContinue">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+PAGE 9 : POV DRIVE
+========================================== -->
+
+<section
+id="pageDrive"
+class="page">
+
+<div id="driveScene">
+
+<div id="driveSky"></div>
+
+<div id="driveMountains"></div>
+
+<div id="driveTrees"></div>
+
+<div id="driveRoad">
+
+<div id="roadLines"></div>
+
+</div>
+
+<div id="dashboard">
+
+<div id="steeringWheel"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+PAGE 10 : SUNSET
+========================================== -->
+
+<section
+id="pageSunset"
+class="page">
+
+<div id="sunsetScene">
+
+<div id="sun"></div>
+
+<div id="moon"></div>
+
+<div id="nightStars"></div>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<div id="sunsetGreeting">
+
+<h1>
+
+Happy Girlfriend Day ❤️
+
+</h1>
+
+<p>
+
+Thank you for being part of this little journey.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+PAGE 11 : MEMORY SCRAPBOOK
+========================================== -->
+
+<section
+id="pageMemory"
+class="page">
+
+<div class="glassCard scrapbookCard">
+
+<h1>
+
+Our Little Story ❤️
+
+</h1>
+
+<p>
+
+Everything you chose is saved here forever.
+
+</p>
+
+<div id="memoryBook">
+
+<div class="memoryItem">
+
+<h2>💐 Bouquet</h2>
+
+<img
+id="memoryBouquetImage"
+src=""
+alt="Bouquet">
+
+</div>
+
+<div class="memoryItem">
+
+<h2>✨ Jhumka</h2>
+
+<img
+id="memoryJhumkaImage"
+src=""
+alt="Jhumka">
+
+</div>
+
+<div class="memoryItem">
+
+<h2>🍫 Chocolate</h2>
+
+<img
+id="memoryChocolateImage"
+src=""
+alt="Chocolate">
+
+</div>
+
+<div class="memoryItem">
+
+<h2>
+
+💌 Your Note
+
+</h2>
+
+<p id="memoryBouquetMessage"></p>
+
+</div>
+
+<div class="memoryItem">
+
+<h2>
+
+❤️ Your Dream
+
+</h2>
+
+<p id="memoryDreamMessage"></p>
+
+</div>
+
+</div>
+
+<div id="endingMessage">
+
+<h2>
+
+Thank You ❤️
+
+</h2>
+
+<p>
+
+I hope this little website made you smile.
+
+No matter where life takes us,
+
+I'll always remember this journey.
+
+</p>
+
+<h3>
+
+Love,
+
+<br>
+
+Mayank ❤️
+
+</h3>
+
+</div>
+
+<button
+id="restartJourney">
+
+❤️ Relive Our Journey ❤️
+
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+<div id="endingScreen">
+
+    <div id="endingHearts"></div>
+
+    <h1>Happy Girlfriend Day ❤️</h1>
+
+    <p>
+        Thank you for experiencing
+        our little story.
+    </p>
+
+    <button id="restartButton"
+            onclick="restartExperience()">
+
+        Replay Story
+
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

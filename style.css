@@ -1,0 +1,2439 @@
+/* ==========================================
+   HAPPY GIRLFRIEND DAY ❤️
+   VERSION 3
+   Made by Mayank
+========================================== */
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#09040f;
+
+color:#ffffff;
+
+overflow-x:hidden;
+
+min-height:100vh;
+
+}
+
+/* ==========================================
+BACKGROUND
+========================================== */
+
+#backgroundGradient{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#7d3cff 0%,
+
+#38165f 40%,
+
+#14091f 70%,
+
+#09040f 100%
+
+);
+
+z-index:-10;
+
+transition:2s;
+
+}
+
+/* ==========================================
+BACKGROUND LAYERS
+========================================== */
+
+#starsContainer,
+#sparklesContainer,
+#petalsContainer,
+#floatingHeartsContainer{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+}
+
+#starsContainer{
+
+z-index:-9;
+
+}
+
+#sparklesContainer{
+
+z-index:-8;
+
+}
+
+#petalsContainer{
+
+z-index:-7;
+
+}
+
+#floatingHeartsContainer{
+
+z-index:-6;
+
+}
+
+/* ==========================================
+MAIN WEBSITE
+========================================== */
+
+#website{
+
+display:none;
+
+width:100%;
+
+min-height:100vh;
+
+}
+
+/* ==========================================
+PAGES
+========================================== */
+
+.page{
+
+display:none;
+
+min-height:100vh;
+
+padding:70px 8%;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+gap:30px;
+
+}
+
+.page.active{
+
+display:flex;
+
+animation:pageFade .7s ease;
+
+}
+
+@keyframes pageFade{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+/* ==========================================
+LOADING PAGE
+========================================== */
+
+#loadingPage{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+}
+
+.loadingCard{
+
+width:470px;
+
+max-width:95%;
+
+padding:45px;
+
+border-radius:30px;
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:
+
+blur(20px);
+
+border:
+
+1px solid rgba(255,255,255,.15);
+
+box-shadow:
+
+0 0 45px rgba(255,0,170,.25);
+
+}
+
+#loadingHeart{
+
+font-size:85px;
+
+animation:
+
+heartBeat 1.3s infinite;
+
+filter:
+
+drop-shadow(0 0 20px hotpink);
+
+}
+
+@keyframes heartBeat{
+
+0%{
+
+transform:scale(1);
+
+}
+
+25%{
+
+transform:scale(1.15);
+
+}
+
+50%{
+
+transform:scale(1);
+
+}
+
+75%{
+
+transform:scale(1.18);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+.loadingCard h1{
+
+font-family:
+
+'Great Vibes',cursive;
+
+font-size:56px;
+
+margin-top:18px;
+
+color:#ffb3ec;
+
+}
+
+.loadingCard p{
+
+margin-top:18px;
+
+font-size:18px;
+
+line-height:1.9;
+
+opacity:.92;
+
+}
+
+/* ==========================================
+LOADING BAR
+========================================== */
+
+.loadingBar{
+
+margin-top:35px;
+
+height:12px;
+
+border-radius:30px;
+
+overflow:hidden;
+
+background:#32184d;
+
+}
+
+#loadingFill{
+
+width:0;
+
+height:100%;
+
+border-radius:30px;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#ff5ca8,
+
+#ff98de,
+
+#ffffff
+
+);
+
+}
+
+/* ==========================================
+HEADINGS
+========================================== */
+
+h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:60px;
+
+color:#ffb5ea;
+
+text-shadow:
+
+0 0 18px hotpink;
+
+}
+
+h2{
+
+font-size:34px;
+
+font-weight:600;
+
+}
+
+p{
+
+font-size:20px;
+
+line-height:1.9;
+
+opacity:.95;
+
+}
+/* ==========================================
+GLASS CARD
+========================================== */
+
+.glassCard{
+
+width:100%;
+max-width:1100px;
+
+padding:45px;
+
+border-radius:30px;
+
+background:
+rgba(255,255,255,.08);
+
+backdrop-filter:
+blur(20px);
+
+border:
+1px solid rgba(255,255,255,.15);
+
+box-shadow:
+0 0 40px rgba(255,0,170,.20);
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:25px;
+
+transition:.4s;
+
+}
+
+.glassCard:hover{
+
+transform:
+translateY(-5px);
+
+box-shadow:
+0 0 60px rgba(255,0,170,.35);
+
+}
+
+/* ==========================================
+BUTTONS
+========================================== */
+
+button{
+
+padding:15px 40px;
+
+border:none;
+
+outline:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+background:
+
+linear-gradient(
+45deg,
+#ff4ea5,
+#b43dff);
+
+transition:.35s;
+
+box-shadow:
+0 0 25px hotpink;
+
+}
+
+button:hover{
+
+transform:
+
+translateY(-4px)
+scale(1.05);
+
+box-shadow:
+0 0 40px deeppink;
+
+}
+
+button:active{
+
+transform:scale(.95);
+
+}
+
+/* ==========================================
+MUSIC BUTTONS
+========================================== */
+
+.musicButtons{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:20px;
+
+width:100%;
+
+}
+
+.musicButtons button{
+
+min-width:220px;
+
+}
+
+/* ==========================================
+IMAGE GALLERY
+========================================== */
+
+.imageGrid{
+
+width:100%;
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(220px,1fr));
+
+gap:28px;
+
+margin-top:15px;
+
+}
+
+/* ==========================================
+IMAGE CARD
+========================================== */
+
+.imageCard{
+
+position:relative;
+
+height:260px;
+
+border-radius:25px;
+
+background:
+
+rgba(255,255,255,.08);
+
+border:
+
+2px solid rgba(255,255,255,.12);
+
+overflow:hidden;
+
+cursor:pointer;
+
+transition:.35s;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.imageCard:hover{
+
+transform:
+
+translateY(-10px)
+scale(1.03);
+
+border-color:
+
+hotpink;
+
+box-shadow:
+
+0 0 35px hotpink;
+
+}
+
+/* ==========================================
+IMAGES
+========================================== */
+
+.imageCard img{
+
+width:88%;
+
+height:88%;
+
+object-fit:contain;
+
+transition:.35s;
+
+user-select:none;
+
+pointer-events:none;
+
+}
+
+.imageCard:hover img{
+
+transform:scale(1.08);
+
+}
+
+/* ==========================================
+SELECTED CARD
+========================================== */
+
+.imageCard.selected{
+
+border:
+
+3px solid #ff6fd5;
+
+box-shadow:
+
+0 0 40px #ff4ec5;
+
+animation:
+
+selectedPulse 1.3s infinite;
+
+}
+
+@keyframes selectedPulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.03);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ==========================================
+SELECTED BADGE
+========================================== */
+
+.selectedBadge{
+
+position:absolute;
+
+top:15px;
+
+right:15px;
+
+padding:8px 16px;
+
+border-radius:50px;
+
+font-size:14px;
+
+font-weight:600;
+
+background:
+
+linear-gradient(
+45deg,
+#ff4ea5,
+#ff86df);
+
+display:none;
+
+box-shadow:
+
+0 0 18px hotpink;
+
+}
+
+.imageCard.selected .selectedBadge{
+
+display:block;
+
+}
+
+/* ==========================================
+TEXTAREA
+========================================== */
+
+textarea{
+
+width:100%;
+
+max-width:700px;
+
+min-height:140px;
+
+padding:18px;
+
+border-radius:18px;
+
+border:
+
+2px solid rgba(255,255,255,.15);
+
+background:
+
+rgba(255,255,255,.08);
+
+color:white;
+
+font-size:17px;
+
+resize:none;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+textarea:focus{
+
+border-color:
+
+hotpink;
+
+box-shadow:
+
+0 0 25px hotpink;
+
+}
+
+/* ==========================================
+FOOD GRID
+========================================== */
+
+.foodGrid{
+
+width:100%;
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(240px,1fr));
+
+gap:25px;
+
+margin-top:15px;
+
+}
+
+.foodCard{
+
+padding:28px;
+
+border-radius:25px;
+
+background:
+
+rgba(255,255,255,.08);
+
+border:
+
+1px solid rgba(255,255,255,.12);
+
+transition:.35s;
+
+}
+
+.foodCard:hover{
+
+transform:
+
+translateY(-8px);
+
+box-shadow:
+
+0 0 30px rgba(255,0,170,.30);
+
+}
+
+.foodEmoji{
+
+font-size:55px;
+
+margin-bottom:18px;
+
+}
+
+.foodCard h3{
+
+font-size:24px;
+
+margin-bottom:12px;
+
+color:#ffb6ec;
+
+}
+
+.foodCard p{
+
+font-size:17px;
+
+line-height:1.8;
+
+opacity:.9;
+
+}
+/* ==========================================
+LOVE LETTER
+========================================== */
+
+#letterPaper{
+
+width:100%;
+
+max-width:850px;
+
+min-height:380px;
+
+padding:40px;
+
+background:
+
+linear-gradient(
+180deg,
+#fffdf8,
+#fff5e8);
+
+color:#3b2c2c;
+
+border-radius:25px;
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.30);
+
+border:8px solid #f8e6c5;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+#letterPaper::before{
+
+content:"❤️";
+
+position:absolute;
+
+top:20px;
+right:25px;
+
+font-size:32px;
+
+opacity:.25;
+
+}
+
+#letterTyping{
+
+font-size:22px;
+
+line-height:2;
+
+white-space:pre-wrap;
+
+text-align:left;
+
+font-family:'Poppins',sans-serif;
+
+min-height:250px;
+
+}
+
+/* ==========================================
+DREAM PAGE
+========================================== */
+
+#dreamChecklist{
+
+width:100%;
+
+max-width:650px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+margin-top:10px;
+
+}
+
+#dreamChecklist label{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+padding:18px 22px;
+
+border-radius:18px;
+
+background:
+
+rgba(255,255,255,.08);
+
+border:
+
+1px solid rgba(255,255,255,.12);
+
+font-size:19px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+#dreamChecklist label:hover{
+
+transform:translateX(8px);
+
+background:
+
+rgba(255,255,255,.12);
+
+box-shadow:
+
+0 0 20px rgba(255,105,180,.30);
+
+}
+
+.dreamCheck{
+
+width:24px;
+
+height:24px;
+
+accent-color:#ff5ca8;
+
+cursor:pointer;
+
+}
+
+/* ==========================================
+PAGE ANIMATIONS
+========================================== */
+
+.page{
+
+animation:
+
+fadeSlide .8s ease;
+
+}
+
+@keyframes fadeSlide{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+/* ==========================================
+FLOATING HEARTS
+========================================== */
+
+.heart{
+
+position:absolute;
+
+font-size:20px;
+
+opacity:.8;
+
+pointer-events:none;
+
+animation:
+
+heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:
+
+translateY(0)
+scale(.6);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(-120vh)
+scale(1.4)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================================
+PETALS
+========================================== */
+
+.petal{
+
+position:absolute;
+
+font-size:26px;
+
+pointer-events:none;
+
+animation:
+
+petalFall linear forwards;
+
+}
+
+@keyframes petalFall{
+
+0%{
+
+transform:
+
+translateY(-80px)
+rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(120vh)
+translateX(120px)
+rotate(720deg);
+
+opacity:.4;
+
+}
+
+}
+
+/* ==========================================
+SPARKLES
+========================================== */
+
+.sparkle{
+
+position:absolute;
+
+width:4px;
+
+height:4px;
+
+background:white;
+
+border-radius:50%;
+
+box-shadow:
+
+0 0 12px white,
+0 0 25px hotpink;
+
+animation:
+
+sparkleFlash 2s infinite;
+
+}
+
+@keyframes sparkleFlash{
+
+0%{
+
+opacity:.2;
+
+transform:scale(.5);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.8);
+
+}
+
+100%{
+
+opacity:.2;
+
+transform:scale(.5);
+
+}
+
+}
+
+/* ==========================================
+STARS
+========================================== */
+
+.star{
+
+position:absolute;
+
+width:3px;
+
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:
+
+starTwinkle 3.5s infinite;
+
+}
+
+@keyframes starTwinkle{
+
+0%{
+
+opacity:.3;
+
+transform:scale(.8);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.8);
+
+}
+
+100%{
+
+opacity:.3;
+
+transform:scale(.8);
+
+}
+
+}
+
+/* ==========================================
+SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#14091f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:
+
+linear-gradient(
+180deg,
+#ff5ca8,
+#b43dff);
+
+border-radius:30px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:
+
+linear-gradient(
+180deg,
+#ff8fd2,
+#d06cff);
+
+}
+
+/* ==========================================
+TEXT SELECTION
+========================================== */
+
+::selection{
+
+background:#ff5ca8;
+
+color:white;
+
+}
+/* ==========================================
+POV DRIVE SCENE
+========================================== */
+
+#pageDrive{
+
+padding:0;
+
+overflow:hidden;
+
+background:#5cb8ff;
+
+}
+
+#driveScene{
+
+position:relative;
+
+width:100%;
+
+height:100vh;
+
+overflow:hidden;
+
+}
+
+/* ==========================================
+SKY
+========================================== */
+
+#driveSky{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:65%;
+
+background:
+
+linear-gradient(
+180deg,
+#72d2ff 0%,
+#b8ecff 45%,
+#ffe3b5 100%);
+
+transition:6s;
+
+}
+
+/* ==========================================
+MOUNTAINS
+========================================== */
+
+#driveMountains{
+
+position:absolute;
+
+bottom:35%;
+left:-10%;
+
+width:120%;
+height:180px;
+
+background:
+
+repeating-linear-gradient(
+135deg,
+transparent 0 80px,
+#6b4c93 80px 160px);
+
+clip-path:
+
+polygon(
+0% 100%,
+8% 45%,
+16% 100%,
+28% 35%,
+40% 100%,
+52% 30%,
+64% 100%,
+76% 40%,
+88% 100%,
+100% 50%,
+100% 100%
+);
+
+opacity:.8;
+
+}
+
+/* ==========================================
+TREES
+========================================== */
+
+#driveTrees{
+
+position:absolute;
+
+bottom:26%;
+
+left:0;
+
+width:300%;
+
+height:180px;
+
+background:
+
+repeating-linear-gradient(
+90deg,
+
+transparent 0 90px,
+
+#145c2f 90px 120px,
+
+transparent 120px 180px
+
+);
+
+animation:
+
+moveTrees 5s linear infinite;
+
+opacity:.9;
+
+}
+
+@keyframes moveTrees{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(-50%);
+
+}
+
+}
+
+/* ==========================================
+ROAD
+========================================== */
+
+#driveRoad{
+
+position:absolute;
+
+bottom:0;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:100%;
+
+height:42%;
+
+background:#2a2a2a;
+
+clip-path:
+
+polygon(
+40% 0,
+60% 0,
+100% 100%,
+0 100%
+);
+
+overflow:hidden;
+
+}
+
+/* ==========================================
+ROAD EDGES
+========================================== */
+
+#driveRoad::before{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+top:0;
+
+width:100%;
+height:100%;
+
+border-left:10px solid #ffffff55;
+
+border-right:10px solid #ffffff55;
+
+box-sizing:border-box;
+
+}
+
+/* ==========================================
+MOVING ROAD LINES
+========================================== */
+
+#roadLines{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:14px;
+
+height:220%;
+
+background:
+
+repeating-linear-gradient(
+
+180deg,
+
+white 0 70px,
+
+transparent 70px 140px
+
+);
+
+animation:
+
+roadMove .45s linear infinite;
+
+}
+
+@keyframes roadMove{
+
+from{
+
+transform:
+
+translate(-50%,-140px);
+
+}
+
+to{
+
+transform:
+
+translate(-50%,0);
+
+}
+
+}
+
+/* ==========================================
+DASHBOARD
+========================================== */
+
+#dashboard{
+
+position:absolute;
+
+bottom:-5px;
+
+left:0;
+
+width:100%;
+
+height:170px;
+
+background:
+
+linear-gradient(
+180deg,
+#1c1c1c,
+#000);
+
+border-top-left-radius:45px;
+
+border-top-right-radius:45px;
+
+box-shadow:
+
+0 -15px 35px rgba(0,0,0,.45);
+
+}
+
+/* ==========================================
+STEERING WHEEL
+========================================== */
+
+#steeringWheel{
+
+position:absolute;
+
+left:50%;
+
+bottom:40px;
+
+transform:translateX(-50%);
+
+width:170px;
+
+height:170px;
+
+border-radius:50%;
+
+border:12px solid #2d2d2d;
+
+box-shadow:
+
+0 0 20px rgba(0,0,0,.45);
+
+}
+
+#steeringWheel::before{
+
+content:"";
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:70px;
+
+height:70px;
+
+border-radius:50%;
+
+background:#333;
+
+}
+
+#steeringWheel::after{
+
+content:"";
+
+position:absolute;
+
+top:15px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:12px;
+
+height:75px;
+
+background:#333;
+
+border-radius:10px;
+
+}
+
+/* ==========================================
+SUNSET SCENE
+========================================== */
+
+#pageSunset{
+
+padding:0;
+
+overflow:hidden;
+
+background:#87ceeb;
+
+}
+
+#sunsetScene{
+
+position:relative;
+
+width:100%;
+
+height:100vh;
+
+overflow:hidden;
+
+background:
+
+linear-gradient(
+180deg,
+#ffb56b,
+#ff7eb6,
+#7b5cff);
+
+transition:8s;
+
+}
+
+/* ==========================================
+SUN
+========================================== */
+
+#sun{
+
+position:absolute;
+
+left:50%;
+
+top:18%;
+
+transform:translateX(-50%);
+
+width:140px;
+
+height:140px;
+
+border-radius:50%;
+
+background:#ffd34d;
+
+box-shadow:
+
+0 0 80px #ffd34d;
+
+animation:
+
+sunsetMove 12s linear forwards;
+
+}
+
+@keyframes sunsetMove{
+
+0%{
+
+top:18%;
+
+}
+
+100%{
+
+top:78%;
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================================
+MOON
+========================================== */
+
+#moon{
+
+position:absolute;
+
+top:-120px;
+
+right:12%;
+
+width:100px;
+
+height:100px;
+
+border-radius:50%;
+
+background:#ffffff;
+
+box-shadow:
+
+0 0 35px white;
+
+opacity:0;
+
+}
+
+/* ==========================================
+NIGHT STARS
+========================================== */
+
+#nightStars{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+opacity:0;
+
+pointer-events:none;
+
+}
+
+/* ==========================================
+FIREWORKS CANVAS
+========================================== */
+
+#fireworksCanvas{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+z-index:20;
+
+}
+
+/* ==========================================
+SUNSET MESSAGE
+========================================== */
+
+#sunsetGreeting{
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+text-align:center;
+
+opacity:0;
+
+white-space:pre-line;
+
+}
+
+#sunsetGreeting h1{
+
+font-size:72px;
+
+color:#fff;
+
+text-shadow:
+
+0 0 25px hotpink;
+
+}
+
+#sunsetGreeting p{
+
+margin-top:20px;
+
+font-size:24px;
+
+max-width:700px;
+
+}
+/* ==========================================
+MEMORY SCRAPBOOK
+========================================== */
+
+.scrapbookCard{
+
+max-width:1200px;
+
+}
+
+#memoryBook{
+
+width:100%;
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+margin-top:30px;
+
+}
+
+.memoryItem{
+
+padding:25px;
+
+border-radius:25px;
+
+background:
+
+rgba(255,255,255,.08);
+
+border:
+
+1px solid rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+transition:.35s;
+
+text-align:center;
+
+}
+
+.memoryItem:hover{
+
+transform:
+
+translateY(-8px);
+
+box-shadow:
+
+0 0 30px rgba(255,105,180,.35);
+
+}
+
+.memoryItem h2{
+
+margin-bottom:18px;
+
+font-size:28px;
+
+color:#ffb5ea;
+
+}
+
+/* ==========================================
+MEMORY IMAGES
+========================================== */
+
+#memoryBouquetImage,
+#memoryJhumkaImage,
+#memoryChocolateImage{
+
+width:220px;
+
+height:220px;
+
+object-fit:contain;
+
+border-radius:20px;
+
+padding:15px;
+
+background:
+
+rgba(255,255,255,.08);
+
+border:
+
+2px solid rgba(255,255,255,.12);
+
+box-shadow:
+
+0 0 25px rgba(255,105,180,.25);
+
+transition:.35s;
+
+}
+
+#memoryBouquetImage:hover,
+#memoryJhumkaImage:hover,
+#memoryChocolateImage:hover{
+
+transform:
+
+scale(1.08)
+rotate(2deg);
+
+box-shadow:
+
+0 0 40px hotpink;
+
+}
+
+#memoryBouquetMessage,
+#memoryDreamMessage{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-top:10px;
+
+}
+
+/* ==========================================
+ENDING MESSAGE
+========================================== */
+
+#endingMessage{
+
+margin-top:40px;
+
+max-width:700px;
+
+text-align:center;
+
+}
+
+#endingMessage h2{
+
+font-size:46px;
+
+margin-bottom:20px;
+
+color:#ffb5ea;
+
+}
+
+#endingMessage p{
+
+font-size:20px;
+
+line-height:2;
+
+margin-bottom:30px;
+
+}
+
+#endingMessage h3{
+
+font-family:
+
+'Great Vibes',cursive;
+
+font-size:48px;
+
+color:#ffb5ea;
+
+text-shadow:
+
+0 0 15px hotpink;
+
+}
+
+/* ==========================================
+RESTART BUTTON
+========================================== */
+
+#restartJourney{
+
+margin-top:40px;
+
+font-size:20px;
+
+padding:18px 45px;
+
+}
+
+/* ==========================================
+NIGHT MODE
+========================================== */
+
+body.nightMode
+#backgroundGradient{
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#040814,
+
+#0a1633,
+
+#120b25,
+
+#05030b
+
+);
+
+transition:4s;
+
+}
+/*=========================================================
+    PAGE FLIP ANIMATIONS
+=========================================================*/
+
+.pageFlipForward{
+
+    animation:flipForward .9s ease forwards;
+
+    transform-origin:left center;
+
+}
+
+.pageFlipBack{
+
+    animation:flipBack .9s ease forwards;
+
+    transform-origin:right center;
+
+}
+
+.pageVisible{
+
+    display:block;
+
+}
+
+.pagePassed{
+
+    display:none;
+
+}
+
+@keyframes flipForward{
+
+    from{
+
+        transform:rotateY(0deg);
+
+    }
+
+    to{
+
+        transform:rotateY(-180deg);
+
+    }
+
+}
+
+@keyframes flipBack{
+
+    from{
+
+        transform:rotateY(-180deg);
+
+    }
+
+    to{
+
+        transform:rotateY(0deg);
+
+    }
+
+}
+
+/*=========================================================
+    FINAL ENDING
+=========================================================*/
+
+#endingScreen{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#000;
+
+    color:#fff;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:opacity 1.5s ease;
+
+    z-index:99999;
+
+}
+
+#endingScreen.endingVisible{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+#endingHearts{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+.endingHeart{
+
+    position:absolute;
+
+    animation:endingHeartFloat 5s linear forwards;
+
+}
+
+@keyframes endingHeartFloat{
+
+    from{
+
+        transform:translateY(0) scale(.5);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-110vh) scale(1.4);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================================
+UTILITY
+========================================== */
+
+.hidden{
+
+display:none !important;
+
+}
+
+.fadeOut{
+
+animation:
+
+fadeOut .6s forwards;
+
+}
+
+.fadeIn{
+
+animation:
+
+fadeIn .8s forwards;
+
+}
+
+@keyframes fadeOut{
+
+to{
+
+opacity:0;
+
+transform:
+
+scale(.96);
+
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:
+
+scale(1.03);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+scale(1);
+
+}
+
+}
+
+/* ==========================================
+RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.glassCard{
+
+padding:30px;
+
+}
+
+h1{
+
+font-size:46px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+.imageGrid{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+.foodGrid{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+#memoryBook{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+#memoryBouquetImage,
+#memoryJhumkaImage,
+#memoryChocolateImage{
+
+width:170px;
+
+height:170px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.page{
+
+padding:40px 20px;
+
+}
+
+.imageGrid{
+
+grid-template-columns:1fr;
+
+}
+
+.foodGrid{
+
+grid-template-columns:1fr;
+
+}
+
+#memoryBook{
+
+grid-template-columns:1fr;
+
+}
+
+.musicButtons{
+
+flex-direction:column;
+
+}
+
+.musicButtons button{
+
+width:100%;
+
+}
+
+textarea{
+
+min-height:120px;
+
+}
+
+#dashboard{
+
+height:120px;
+
+}
+
+#steeringWheel{
+
+width:120px;
+
+height:120px;
+
+bottom:20px;
+
+}
+
+#sun{
+
+width:90px;
+
+height:90px;
+
+}
+
+#moon{
+
+width:70px;
+
+height:70px;
+
+}
+
+#sunsetGreeting h1{
+
+font-size:42px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+h1{
+
+font-size:38px;
+
+}
+
+.loadingCard{
+
+padding:30px;
+
+}
+
+.loadingCard h1{
+
+font-size:42px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+.imageCard{
+
+height:210px;
+
+}
+
+.foodEmoji{
+
+font-size:45px;
+
+}
+
+#memoryBouquetImage,
+#memoryJhumkaImage,
+#memoryChocolateImage{
+
+width:140px;
+
+height:140px;
+
+}
+
+}
+
+/* ==========================================
+END OF VERSION 3 CSS
+========================================== */
